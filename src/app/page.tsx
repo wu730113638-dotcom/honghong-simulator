@@ -139,7 +139,7 @@ export default function HomePage() {
       {/* Header */}
       <div className="text-center mb-8 max-w-md">
         <div className="text-5xl mb-4">💕</div>
-        <h1 className="text-3xl font-bold text-primary mb-2">哄哄模拟器</h1>
+        <h1 className="text-3xl font-bold text-purple-500 mb-2">哄哄模拟器</h1>
         <p className="text-muted-foreground text-sm">
           选择场景和角色性格，来一场甜蜜又刺激的哄人挑战吧！
         </p>
